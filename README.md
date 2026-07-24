@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on: Full-stack projects & my voice assistant "Sophia" (JS/HTML/CSS).<br>👯 I’m looking to collaborate on: Python & Frontend web development.<br>🤝 I’m looking for help with: Backend logic & Data Science concepts.<br>🌱 I’m currently learning: Python, Data Science, & leveraging AI tools.<br>💬 Ask me about: Web Dev, AI tools, or my passion for learning new tech!<br>⚡ Fun fact: I love coding, cricket, and reading classic Hindi poetry!<br>   Skills from Cloud Vault Project:<br>    Cloud & Storage: AWS S3 Integration<br>    Data Security: AES-256 Cryptography<br>    Authentication: JWT (JSON Web Tokens)<br>    Web Security: Custom Anti-Bot CAPTCHA<br>    Backend: Node.js, Express.js, RESTful<br>
+🔭 I’m currently working on: Full-stack projects & my voice assistant "Sophia" (JS/HTML/CSS).<br>👯 I’m looking to collaborate on: Python & Frontend web development.<br>🤝 I’m looking for help with: Backend logic & Data Science concepts.<br>🌱 I’m currently learning: Python, Data Science, & leveraging AI tools.<br>💬 Ask me about: Web Dev, AI tools, or my passion for learning new tech!<br>⚡ Fun fact: I love coding, cricket, and reading classic Hindi poetry!<br>   
 
 
 ## 🌐 Socials:
